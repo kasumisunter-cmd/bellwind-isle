@@ -1,0 +1,22 @@
+{
+  "name": "bellwind-isle",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "风铃屿 · A small two-player island survival game",
+  "scripts": {
+    "build": "node src/pack.cjs",
+    "start": "node server.cjs --lan"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "ws": "8.18.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.11"
+  },
+  "license": "MIT"
+}
